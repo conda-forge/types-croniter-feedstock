@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "6.2.4.20261122"
+  version: "7.0.0.20261216"
 
 package:
   name: types-croniter
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-croniter/types_croniter-${{ version }}.tar.gz
-  sha256: c777dcde6a783dcc3b7959bf3b4e3ea3689dfa2da389270ff9879221b02c2bd0
+  sha256: 16b13fa70916e45d700bdfd1341e7b8e6af897f5bb0c9d428e6fa010dea2fb6f
 
 build:
   number: 0
