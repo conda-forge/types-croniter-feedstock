@@ -9,7 +9,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/t/types-croniter/types_croniter-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/t/types-croniter/types_croniter-${{ version }}.tar.gz
   sha256: 790eccd8ec1812979239361ac4a5a0014a6b00eb1b730d23208c2bf3b89169b4
 
 build:
@@ -32,6 +32,12 @@ tests:
       site_packages:
         - croniter-stubs/*.{pyi,typed,toml}
         - types_croniter-${{ version }}.dist-info/**
+  - python:
+      imports: []
+      pip_check: true
+      python_version:
+        - ${{ python_min }}.*
+        - ${{ python_check_max }}.*
   - requirements:
       run:
         - croniter
